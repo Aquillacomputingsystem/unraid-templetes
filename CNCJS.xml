@@ -13,7 +13,7 @@
   <Category>Tools:</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL/>
-  <Icon>https://cnc.js.org/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Aquillacomputingsystem/unraid-templetes/main/Images/cncjs-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
